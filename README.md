@@ -29,7 +29,7 @@ sumAndSquare(1, 2); // 5
 
 ---
 
-![version](https://img.shields.io/badge/version-1.7.17-green.svg)
+![version](https://img.shields.io/badge/version-1.7.17--alpha-green.svg)
 
 ### Version history
 
